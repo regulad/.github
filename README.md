@@ -51,6 +51,12 @@ feature request forms. GitHub offers them in every repository that has no
 gets none of these. Both forms ask whether AI was used, and blank issues are
 off, so that question can't be skipped.
 
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the model Claude Opus 5.5 was used to accelerate
+the iteration of this project.
+
 ## Licence
 
 Free software, under the GNU Affero General Public License, version 3 or (at
